@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juan David — Frontend Developer</title>
+  <meta name="description" content="Portafolio de Juan David, Frontend Developer.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navegación fija -->
+  <header class="nav">
+    <span class="nav__logo">JD</span>
+    <nav class="nav__links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+    </nav>
+  </header>
+
+  <!-- HOME -->
+  <section id="home" class="section hero">
+    <div class="reveal">
+      <p class="hero__eyebrow">Hola, soy</p>
+      <h1 class="hero__name">Juan David</h1>
+      <p class="hero__tagline">Frontend Developer</p>
+      <a href="#projects" class="btn">Ver proyectos</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section about">
+    <div class="reveal">
+      <h2 class="section__title">About</h2>
+      <p class="about__text">
+        Soy desarrollador frontend enfocado en construir interfaces limpias, rápidas
+        y accesibles. Me interesa el detalle visual, la experiencia de usuario y
+        escribir código simple y mantenible. Disfruto aprender nuevas herramientas
+        y aplicar buenas prácticas en cada proyecto que construyo.
+      </p>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section projects">
+    <div class="reveal">
+      <h2 class="section__title">Projects</h2>
+      <!-- El grid se renderiza dinámicamente desde script.js -->
+      <div id="projects-grid" class="projects__grid"></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2026 Juan David. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
